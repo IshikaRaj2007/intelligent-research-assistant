@@ -22,3 +22,20 @@ to clean and tokenize research documents.
 ### Technologies
 - Python
 - Regular Expressions
+
+## Day 2 - Mathematics for NLP
+
+### Concepts Learned
+- Scalars, vectors and matrices
+- Vector addition and subtraction
+- Dot product
+- Vector magnitude
+- Vector normalization
+
+### Implementation
+Implemented vector operations using NumPy.
+
+### Technologies
+- Python
+- NumPy
+
