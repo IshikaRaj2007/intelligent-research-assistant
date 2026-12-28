@@ -39,3 +39,29 @@ Implemented vector operations using NumPy.
 - Python
 - NumPy
 
+## Day 3 - TF-IDF and Information Retrieval
+
+### Concepts Learned
+- Bag of Words
+- Term Frequency (TF)
+- Inverse Document Frequency (IDF)
+- TF-IDF mathematical formula
+- Document Frequency
+- Cosine Similarity
+
+### Implementation
+Built a TF-IDF search engine from scratch
+using Python, NumPy and mathematical formulas.
+
+### Features
+- Text preprocessing
+- Vocabulary generation
+- IDF calculation
+- TF-IDF vector generation
+- Document ranking
+
+### Technologies
+- Python
+- NumPy
+- Regular Expressions
+
