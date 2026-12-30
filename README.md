@@ -88,3 +88,32 @@ engine using NumPy.
 ### Technologies
 - Python
 - NumPy
+
+## Day 5 - Word Embeddings
+
+### Concepts Learned
+- One-hot encoding
+- Sparse vs dense representations
+- Distributional hypothesis
+- Word2Vec
+- CBOW and Skip-gram
+- Context windows
+- Softmax fundamentals
+- Co-occurrence matrices
+
+### Implementation
+Built a simple word co-occurrence
+representation model using NumPy.
+
+### Features
+- Vocabulary generation
+- Context window processing
+- Co-occurrence matrix
+- Word vector representations
+- Cosine similarity between words
+
+### Technologies
+- Python
+- NumPy
+- Regular Expressions
+
