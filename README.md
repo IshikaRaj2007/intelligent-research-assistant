@@ -65,3 +65,26 @@ using Python, NumPy and mathematical formulas.
 - NumPy
 - Regular Expressions
 
+## Day 4 - Cosine Similarity and Document Ranking
+
+### Concepts Learned
+- Cosine Similarity
+- Dot Product
+- Vector Magnitude
+- Euclidean Distance
+- Top-K Retrieval
+- Document Ranking
+
+### Implementation
+Built a similarity-based document ranking
+engine using NumPy.
+
+### Features
+- Cosine similarity calculation
+- Euclidean distance calculation
+- Document ranking
+- Top-K retrieval
+
+### Technologies
+- Python
+- NumPy
