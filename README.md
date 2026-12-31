@@ -117,3 +117,26 @@ representation model using NumPy.
 - NumPy
 - Regular Expressions
 
+## Day 6 - Sentence Transformers and Semantic Search
+
+### Concepts Learned
+- Word embeddings vs sentence embeddings
+- Sentence Transformers
+- Pretrained embedding models
+- all-MiniLM-L6-v2
+- 384-dimensional embeddings
+- Cosine similarity
+- Semantic search
+
+### Implementation
+- Generated sentence embeddings
+- Calculated sentence similarity
+- Built a semantic search engine
+- Ranked documents based on semantic relevance
+
+### Technologies
+- Python
+- Sentence Transformers
+- Scikit-learn
+- NumPy
+
