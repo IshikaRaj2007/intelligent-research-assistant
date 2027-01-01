@@ -161,4 +161,21 @@ representation model using NumPy.
 - Scikit-learn
 - Sentence Transformers
 
+## Day 8 - Introduction to RAG
+
+### Concepts Learned
+- Retrieval-Augmented Generation
+- Limitations of traditional LLMs
+- RAG architecture
+- Indexing pipeline
+- Retrieval and generation pipeline
+- Top-K retrieval
+- RAG vs fine-tuning
+
+### Implementation
+- Created a RAG architecture blueprint
+- Documented the complete RAG workflow
+
+### Technologies
+- Python
 
