@@ -140,3 +140,25 @@ representation model using NumPy.
 - Scikit-learn
 - NumPy
 
+## Day 7 - TF-IDF vs Semantic Search
+
+### Concepts Learned
+- Keyword-based retrieval
+- Semantic retrieval
+- Sparse vs dense representations
+- Retrieval comparison
+- Hybrid search fundamentals
+
+### Implementation
+- Implemented TF-IDF retrieval
+- Implemented semantic retrieval
+- Compared similarity scores
+- Tested multiple search queries
+
+### Technologies
+- Python
+- NumPy
+- Scikit-learn
+- Sentence Transformers
+
+
