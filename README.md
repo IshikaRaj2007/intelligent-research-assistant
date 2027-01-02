@@ -179,3 +179,24 @@ representation model using NumPy.
 ### Technologies
 - Python
 
+## Day 9 - PDF Loading and Text Extraction
+
+### Concepts Learned
+- PDF text extraction
+- PyPDF library
+- PDF page handling
+- Page-level metadata
+- Text-based vs scanned PDFs
+- OCR fundamentals
+
+### Implementation
+- Created a PDF text extraction utility
+- Extracted text page by page
+- Preserved page numbers
+- Inspected extracted text
+
+### Technologies
+- Python
+- PyPDF
+
+
