@@ -199,4 +199,26 @@ representation model using NumPy.
 - Python
 - PyPDF
 
+## Day 10 - Text Chunking
+
+### Concepts Learned
+- Importance of text chunking
+- Chunk size
+- Chunk overlap
+- Step size
+- Fixed-size chunking
+- Sentence-based chunking
+- Paragraph-based chunking
+- Recursive chunking
+
+### Implementation
+- Built a text chunking utility
+- Split extracted PDF text into chunks
+- Implemented configurable chunk size and overlap
+- Preserved source and page metadata
+
+### Technologies
+- Python
+
+
 
